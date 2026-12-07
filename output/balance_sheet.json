@@ -1,0 +1,330 @@
+{
+  "currency": "GBP",
+  "as_of": "2024-12-31",
+  "assets": [
+    {
+      "account_code": "1100",
+      "account_name": "Cash and cash equivalents",
+      "amount_gbp": null,
+      "known_amount_gbp": "7787215.90",
+      "source_rows": [
+        "tb_us.csv:L2",
+        "fx_rates.csv:L6",
+        "tb_uk.csv:L2",
+        "tb_uk.csv:L3",
+        "tb_in.csv:L2",
+        "fx_rates.csv:L11"
+      ]
+    },
+    {
+      "account_code": "1200",
+      "account_name": "Trade receivables",
+      "amount_gbp": "6665436.66",
+      "source_rows": [
+        "tb_us.csv:L3",
+        "fx_rates.csv:L6",
+        "tb_uk.csv:L4",
+        "adjustments.json:L211",
+        "tb_in.csv:L3",
+        "fx_rates.csv:L11"
+      ]
+    },
+    {
+      "account_code": "1250",
+      "account_name": "Intercompany receivables",
+      "amount_gbp": "0.00",
+      "source_rows": [
+        "tb_us.csv:L4",
+        "fx_rates.csv:L6"
+      ]
+    },
+    {
+      "account_code": "1300",
+      "account_name": "Inventory",
+      "amount_gbp": "3218502.18",
+      "source_rows": [
+        "tb_us.csv:L5",
+        "adjustments.json:L76",
+        "fx_rates.csv:L6",
+        "tb_uk.csv:L5",
+        "tb_in.csv:L4",
+        "fx_rates.csv:L11"
+      ]
+    },
+    {
+      "account_code": "1400",
+      "account_name": "Prepayments",
+      "amount_gbp": "497942.01",
+      "source_rows": [
+        "tb_us.csv:L6",
+        "adjustments.json:L57",
+        "fx_rates.csv:L6",
+        "tb_uk.csv:L6",
+        "adjustments.json:L187",
+        "tb_in.csv:L7",
+        "fx_rates.csv:L11"
+      ]
+    },
+    {
+      "account_code": "1500",
+      "account_name": "Property, plant and equipment - cost",
+      "amount_gbp": "13174020.23",
+      "source_rows": [
+        "tb_us.csv:L7",
+        "fx_rates.csv:L6",
+        "tb_uk.csv:L7",
+        "tb_in.csv:L5",
+        "fx_rates.csv:L11"
+      ]
+    },
+    {
+      "account_code": "1510",
+      "account_name": "Property, plant and equipment - accumulated depreciation",
+      "amount_gbp": "-4166669.11",
+      "source_rows": [
+        "tb_us.csv:L8",
+        "adjustments.json:L38",
+        "fx_rates.csv:L6",
+        "tb_uk.csv:L8",
+        "adjustments.json:L154",
+        "tb_in.csv:L6",
+        "adjustments.json:L382",
+        "fx_rates.csv:L11"
+      ]
+    },
+    {
+      "account_code": "1600",
+      "account_name": "Investments in subsidiaries",
+      "amount_gbp": "0.00",
+      "source_rows": [
+        "tb_us.csv:L9",
+        "fx_rates.csv:L6"
+      ]
+    },
+    {
+      "account_code": "1610",
+      "account_name": "Investments in subsidiaries - India",
+      "amount_gbp": "0.00",
+      "source_rows": [
+        "tb_us.csv:L10",
+        "fx_rates.csv:L6"
+      ]
+    },
+    {
+      "account_code": "1700",
+      "account_name": "Goodwill",
+      "amount_gbp": "1375815.07",
+      "source_rows": [
+        "tb_us.csv:L10",
+        "tb_in.csv:L12",
+        "fx_rates.csv:L6",
+        "fx_rates.csv:L11",
+        "tb_in.csv:L13",
+        "in_pl_monthly.csv:L2",
+        "in_pl_monthly.csv:L3",
+        "in_pl_monthly.csv:L4",
+        "in_pl_monthly.csv:L11",
+        "in_pl_monthly.csv:L12",
+        "in_pl_monthly.csv:L13",
+        "in_pl_monthly.csv:L20",
+        "in_pl_monthly.csv:L21",
+        "in_pl_monthly.csv:L22",
+        "in_pl_monthly.csv:L29",
+        "in_pl_monthly.csv:L30",
+        "in_pl_monthly.csv:L31",
+        "in_pl_monthly.csv:L38",
+        "in_pl_monthly.csv:L39",
+        "in_pl_monthly.csv:L40",
+        "in_pl_monthly.csv:L47",
+        "in_pl_monthly.csv:L48",
+        "in_pl_monthly.csv:L49",
+        "in_pl_monthly.csv:L56",
+        "in_pl_monthly.csv:L57",
+        "in_pl_monthly.csv:L58",
+        "in_pl_monthly.csv:L65",
+        "in_pl_monthly.csv:L66",
+        "in_pl_monthly.csv:L67"
+      ]
+    }
+  ],
+  "total_assets": null,
+  "known_total_assets": "28552262.95",
+  "liabilities": [
+    {
+      "account_code": "2100",
+      "account_name": "Trade payables",
+      "amount_gbp": "4104779.23",
+      "source_rows": [
+        "tb_us.csv:L11",
+        "fx_rates.csv:L6",
+        "tb_uk.csv:L9",
+        "tb_in.csv:L8",
+        "fx_rates.csv:L11"
+      ]
+    },
+    {
+      "account_code": "2150",
+      "account_name": "Intercompany payables",
+      "amount_gbp": "0.00",
+      "source_rows": [
+        "tb_uk.csv:L10",
+        "fx_rates.csv:L6",
+        "intercompany.csv:L6"
+      ]
+    },
+    {
+      "account_code": "2200",
+      "account_name": "Accruals",
+      "amount_gbp": "859226.34",
+      "source_rows": [
+        "tb_us.csv:L12",
+        "adjustments.json:L19",
+        "adjustments.json:L95",
+        "fx_rates.csv:L6",
+        "tb_uk.csv:L11",
+        "adjustments.json:L135",
+        "adjustments.json:L168",
+        "tb_in.csv:L9",
+        "adjustments.json:L230",
+        "adjustments.json:L249",
+        "adjustments.json:L344",
+        "fx_rates.csv:L11"
+      ]
+    },
+    {
+      "account_code": "2300",
+      "account_name": "Deferred income",
+      "amount_gbp": "483272.15",
+      "source_rows": [
+        "tb_us.csv:L13",
+        "fx_rates.csv:L6",
+        "tb_uk.csv:L12"
+      ]
+    },
+    {
+      "account_code": "2400",
+      "account_name": "Income tax payable",
+      "amount_gbp": "770007.16",
+      "source_rows": [
+        "tb_us.csv:L14",
+        "fx_rates.csv:L6",
+        "tb_uk.csv:L13",
+        "tb_in.csv:L10",
+        "fx_rates.csv:L11"
+      ]
+    },
+    {
+      "account_code": "2500",
+      "account_name": "Borrowings",
+      "amount_gbp": "3911844.93",
+      "source_rows": [
+        "tb_us.csv:L15",
+        "fx_rates.csv:L6",
+        "tb_in.csv:L11",
+        "fx_rates.csv:L11"
+      ]
+    }
+  ],
+  "total_liabilities": "10129129.80",
+  "known_total_liabilities": "10129129.80",
+  "equity": [
+    {
+      "account_code": "3100",
+      "account_name": "Share capital",
+      "amount_gbp": "1250000.00",
+      "source_rows": [
+        "prior_year_group.csv:L2",
+        "tb_us.csv:L16",
+        "tb_uk.csv:L14",
+        "tb_in.csv:L12",
+        "fx_rates.csv:L6",
+        "fx_rates.csv:L11"
+      ]
+    },
+    {
+      "account_code": "3200",
+      "account_name": "Retained earnings",
+      "amount_gbp": null,
+      "known_amount_gbp": "15414229.51",
+      "source_rows": [
+        "prior_year_group.csv:L3",
+        "tb_us.csv:L17",
+        "tb_uk.csv:L15",
+        "tb_in.csv:L13",
+        "fx_rates.csv:L6",
+        "fx_rates.csv:L11"
+      ]
+    },
+    {
+      "account_code": "3300",
+      "account_name": "Translation reserve",
+      "amount_gbp": "456806.11",
+      "source_rows": [
+        "prior_year_group.csv:L4",
+        "fx_rates.csv:L6",
+        "fx_rates.csv:L3",
+        "tb_us.csv:L9",
+        "tb_us.csv:L10",
+        "fx_rates.csv:L11"
+      ]
+    },
+    {
+      "account_code": "3400",
+      "account_name": "Non-controlling interest",
+      "amount_gbp": "1325107.53",
+      "source_rows": [
+        "prior_year_group.csv:L5",
+        "tb_in.csv:L12",
+        "fx_rates.csv:L6",
+        "fx_rates.csv:L11",
+        "tb_in.csv:L13",
+        "in_pl_monthly.csv:L2",
+        "in_pl_monthly.csv:L3",
+        "in_pl_monthly.csv:L4",
+        "in_pl_monthly.csv:L11",
+        "in_pl_monthly.csv:L12",
+        "in_pl_monthly.csv:L13",
+        "in_pl_monthly.csv:L20",
+        "in_pl_monthly.csv:L21",
+        "in_pl_monthly.csv:L22",
+        "in_pl_monthly.csv:L29",
+        "in_pl_monthly.csv:L30",
+        "in_pl_monthly.csv:L31",
+        "in_pl_monthly.csv:L38",
+        "in_pl_monthly.csv:L39",
+        "in_pl_monthly.csv:L40",
+        "in_pl_monthly.csv:L47",
+        "in_pl_monthly.csv:L48",
+        "in_pl_monthly.csv:L49",
+        "in_pl_monthly.csv:L56",
+        "in_pl_monthly.csv:L57",
+        "in_pl_monthly.csv:L58",
+        "in_pl_monthly.csv:L65",
+        "in_pl_monthly.csv:L66",
+        "in_pl_monthly.csv:L67"
+      ]
+    }
+  ],
+  "total_equity": null,
+  "known_total_equity": "18446143.15",
+  "total_liabilities_and_equity": null,
+  "excluded_carrying_gbp": "23010.00",
+  "unvalued_fx_items": [
+    {
+      "entity": "UK",
+      "local_code": "1210",
+      "local_name": "Bank - DBS SGD",
+      "group_account_code": "1100",
+      "group_account_name": "Cash and cash equivalents",
+      "txn_currency": "SGD",
+      "txn_amount": "40000.00",
+      "functional_currency": "GBP",
+      "excluded_carrying_gbp": "23010.00",
+      "value_gbp": null,
+      "reason": "Missing GBP/SGD closing rate at 2024-12-31 in fx_rates.csv",
+      "source_rows": [
+        "tb_uk.csv:L3"
+      ]
+    }
+  ]
+}

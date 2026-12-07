@@ -1,0 +1,205 @@
+{
+  "currency": "GBP",
+  "period": "FY2024 (2024-01-01 to 2024-12-31; Northwind India Pvt Ltd post-acquisition 2024-07-01 to 2024-12-31)",
+  "revenue": [
+    {
+      "account_code": "4100",
+      "account_name": "Revenue",
+      "amount_gbp": "28301607.81",
+      "source_rows": [
+        "tb_us.csv:L18",
+        "fx_rates.csv:L3",
+        "tb_uk.csv:L16",
+        "in_pl_monthly.csv:L5",
+        "in_pl_monthly.csv:L6",
+        "in_pl_monthly.csv:L7",
+        "in_pl_monthly.csv:L8",
+        "in_pl_monthly.csv:L9",
+        "in_pl_monthly.csv:L10",
+        "fx_rates.csv:L4",
+        "fx_rates.csv:L9"
+      ]
+    },
+    {
+      "account_code": "4200",
+      "account_name": "Intercompany management fee income",
+      "amount_gbp": "0.00",
+      "source_rows": [
+        "tb_us.csv:L19",
+        "fx_rates.csv:L3"
+      ]
+    }
+  ],
+  "total_revenue": "28301607.81",
+  "expenses": [
+    {
+      "account_code": "5100",
+      "account_name": "Cost of sales",
+      "amount_gbp": "15216592.61",
+      "source_rows": [
+        "tb_us.csv:L20",
+        "adjustments.json:L71",
+        "fx_rates.csv:L3",
+        "tb_uk.csv:L17",
+        "in_pl_monthly.csv:L14",
+        "in_pl_monthly.csv:L15",
+        "in_pl_monthly.csv:L16",
+        "in_pl_monthly.csv:L17",
+        "in_pl_monthly.csv:L18",
+        "in_pl_monthly.csv:L19",
+        "adjustments.json:L282",
+        "fx_rates.csv:L4",
+        "fx_rates.csv:L9"
+      ]
+    },
+    {
+      "account_code": "6100",
+      "account_name": "Staff costs",
+      "amount_gbp": "5377709.98",
+      "source_rows": [
+        "tb_us.csv:L21",
+        "adjustments.json:L14",
+        "fx_rates.csv:L3",
+        "tb_uk.csv:L18",
+        "tb_uk.csv:L19",
+        "in_pl_monthly.csv:L23",
+        "in_pl_monthly.csv:L24",
+        "in_pl_monthly.csv:L25",
+        "in_pl_monthly.csv:L26",
+        "in_pl_monthly.csv:L27",
+        "in_pl_monthly.csv:L28",
+        "adjustments.json:L244",
+        "fx_rates.csv:L4",
+        "fx_rates.csv:L9"
+      ]
+    },
+    {
+      "account_code": "6200",
+      "account_name": "Rent and occupancy",
+      "amount_gbp": "789466.86",
+      "source_rows": [
+        "tb_us.csv:L22",
+        "fx_rates.csv:L3",
+        "tb_uk.csv:L20",
+        "adjustments.json:L192",
+        "in_pl_monthly.csv:L32",
+        "in_pl_monthly.csv:L33",
+        "in_pl_monthly.csv:L34",
+        "in_pl_monthly.csv:L35",
+        "in_pl_monthly.csv:L36",
+        "in_pl_monthly.csv:L37",
+        "fx_rates.csv:L4",
+        "fx_rates.csv:L9"
+      ]
+    },
+    {
+      "account_code": "6300",
+      "account_name": "Intercompany management fees",
+      "amount_gbp": "0.00",
+      "source_rows": [
+        "tb_uk.csv:L22",
+        "intercompany.csv:L6",
+        "fx_rates.csv:L6"
+      ]
+    },
+    {
+      "account_code": "6400",
+      "account_name": "Depreciation",
+      "amount_gbp": "1010034.30",
+      "source_rows": [
+        "tb_us.csv:L23",
+        "adjustments.json:L33",
+        "fx_rates.csv:L3",
+        "tb_uk.csv:L21",
+        "adjustments.json:L149",
+        "in_pl_monthly.csv:L41",
+        "in_pl_monthly.csv:L42",
+        "in_pl_monthly.csv:L43",
+        "in_pl_monthly.csv:L44",
+        "in_pl_monthly.csv:L45",
+        "in_pl_monthly.csv:L46",
+        "adjustments.json:L377",
+        "fx_rates.csv:L4",
+        "fx_rates.csv:L9"
+      ]
+    },
+    {
+      "account_code": "6500",
+      "account_name": "Other operating expenses",
+      "amount_gbp": "1675154.56",
+      "source_rows": [
+        "tb_us.csv:L24",
+        "adjustments.json:L52",
+        "fx_rates.csv:L3",
+        "tb_uk.csv:L23",
+        "adjustments.json:L130",
+        "adjustments.json:L173",
+        "adjustments.json:L206",
+        "in_pl_monthly.csv:L50",
+        "in_pl_monthly.csv:L51",
+        "in_pl_monthly.csv:L52",
+        "in_pl_monthly.csv:L53",
+        "in_pl_monthly.csv:L54",
+        "in_pl_monthly.csv:L55",
+        "adjustments.json:L225",
+        "adjustments.json:L287",
+        "fx_rates.csv:L4",
+        "fx_rates.csv:L9"
+      ]
+    },
+    {
+      "account_code": "7100",
+      "account_name": "Finance costs",
+      "amount_gbp": "300580.07",
+      "source_rows": [
+        "tb_us.csv:L25",
+        "adjustments.json:L90",
+        "fx_rates.csv:L3",
+        "in_pl_monthly.csv:L59",
+        "in_pl_monthly.csv:L60",
+        "in_pl_monthly.csv:L61",
+        "in_pl_monthly.csv:L62",
+        "in_pl_monthly.csv:L63",
+        "in_pl_monthly.csv:L64",
+        "adjustments.json:L339",
+        "fx_rates.csv:L4",
+        "fx_rates.csv:L9"
+      ]
+    },
+    {
+      "account_code": "7300",
+      "account_name": "Foreign exchange gains and losses",
+      "amount_gbp": "9991.67",
+      "source_rows": [
+        "tb_uk.csv:L10",
+        "fx_rates.csv:L6",
+        "tb_us.csv:L19",
+        "fx_rates.csv:L3",
+        "tb_uk.csv:L22",
+        "intercompany.csv:L6"
+      ]
+    },
+    {
+      "account_code": "8100",
+      "account_name": "Income tax expense",
+      "amount_gbp": "1051738.12",
+      "source_rows": [
+        "tb_us.csv:L26",
+        "fx_rates.csv:L3",
+        "tb_uk.csv:L24",
+        "in_pl_monthly.csv:L68",
+        "in_pl_monthly.csv:L69",
+        "in_pl_monthly.csv:L70",
+        "in_pl_monthly.csv:L71",
+        "in_pl_monthly.csv:L72",
+        "in_pl_monthly.csv:L73",
+        "fx_rates.csv:L4",
+        "fx_rates.csv:L9"
+      ]
+    }
+  ],
+  "total_expenses": "25431268.17",
+  "group_profit": "2870339.64",
+  "profit_owners": "2809481.58",
+  "profit_nci": "60858.06"
+}

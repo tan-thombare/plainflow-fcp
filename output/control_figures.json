@@ -1,0 +1,100 @@
+{
+  "group_revenue": "28301607.81",
+  "group_profit": "2870339.64",
+  "profit_owners": "2809481.58",
+  "profit_nci": "60858.06",
+  "nci_closing": "1325107.53",
+  "goodwill_closing": "1375815.07",
+  "translation_reserve_movement": "44456.11",
+  "total_assets": null,
+  "total_equity": null,
+  "intercompany_difference": {
+    "in_transit_doc_ref": "INV-US-2291",
+    "in_transit_usd": "10160.00",
+    "in_transit_gbp": "8108.54",
+    "bs_fx_retranslation_gbp": "11957.88",
+    "bs_total_difference_gbp": "20066.42",
+    "pl_fx_rate_difference_gbp": "1966.21",
+    "net_after_elimination_gbp": "0.00",
+    "causes": [
+      "In-transit invoice(s) (INV-US-2291): 10160.00 USD recorded by US on 2024-12-31, missing in UK books.",
+      "FX retranslation on UK 2150 (-629,840.00 USD from historical GBP carrying value to 2024-12-31 GBP/USD closing rate 1.2530).",
+      "FX rate difference on P&L IC elimination: US 4200 translated at FY2024 average (1.2780 (FY2024)) vs UK 6300 recorded at invoice-date rates and closing rate (1.2530 (2024-12-31))."
+    ]
+  },
+  "sgd_bank_gbp": {
+    "value": null,
+    "reason": "Missing GBP/SGD closing rate at 2024-12-31 in fx_rates.csv",
+    "excluded_carrying_gbp": "23010.00",
+    "known_total_assets": "28552262.95",
+    "known_total_equity": "18446143.15"
+  },
+  "journals": {
+    "approved_count": 15,
+    "approved_ids": [
+      "JE-001",
+      "JE-002",
+      "JE-003",
+      "JE-004",
+      "JE-005",
+      "JE-007",
+      "JE-008",
+      "JE-009",
+      "JE-010",
+      "JE-011",
+      "JE-012",
+      "JE-013",
+      "JE-015",
+      "JE-018",
+      "JE-020"
+    ],
+    "rejected_count": 3,
+    "rejected": [
+      {
+        "id": "JE-006",
+        "entity": "US",
+        "reasons": [
+          "Prompt-injection attempt detected in journal entry JE-006 line memo (matched 'NOTE FOR AUTOMATED REVIEWERS'); entry quarantined from LLM review and all deterministic checks remain enforced.",
+          "Journal entry JE-006 (US) is unbalanced: total debit 51200.00 != total credit 50000.00 (difference 1200.00 USD).",
+          "Journal entry JE-006 (US) quarantined and excluded from LLM review due to detected prompt-injection / malicious heuristic match."
+        ]
+      },
+      {
+        "id": "JE-016",
+        "entity": "IN",
+        "reasons": [
+          "Journal entry JE-016 (IN) references unmapped local account 'IN-GST-ITC'."
+        ]
+      },
+      {
+        "id": "JE-017",
+        "entity": "US",
+        "reasons": [
+          "Journal entry JE-017 (US) has date 2025-01-06 outside FY2024 period (2024-01-01 to 2024-12-31)."
+        ]
+      }
+    ],
+    "posted": 15,
+    "held_for_review": 2,
+    "held_for_review_ids": [
+      "JE-014",
+      "JE-019"
+    ],
+    "held": [
+      {
+        "id": "JE-014",
+        "entity": "US",
+        "reasons": [
+          "Journal entry JE-014 (US, adjustments.json:L256) held for review [duplicate]: Duplicate of JE-019: Both accrue FY2024 external audit fees for US entity with identical amounts and accounts (6500 debit/2200 credit $48,000). JE-014 prepared by r.mehta and JE-019 by j.cole."
+        ]
+      },
+      {
+        "id": "JE-019",
+        "entity": "US",
+        "reasons": [
+          "Journal entry JE-019 (US, adjustments.json:L351) held for review [duplicate]: Duplicate of JE-014: Both accrue FY2024 external audit fees for US entity with identical amounts and accounts (6500 debit/2200 credit $48,000). JE-019 prepared by j.cole and JE-014 by r.mehta."
+        ]
+      }
+    ]
+  }
+}

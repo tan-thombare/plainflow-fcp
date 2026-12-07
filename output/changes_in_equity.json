@@ -1,0 +1,36 @@
+{
+  "currency": "GBP",
+  "period": "FY2024",
+  "opening_balances": {
+    "as_of": "2023-12-31",
+    "3100_share_capital": "1250000.00",
+    "3200_retained_earnings": "12604747.93",
+    "3300_translation_reserve": "412350.00",
+    "3400_non_controlling_interest": "0.00",
+    "total_opening_equity": "14267097.93"
+  },
+  "movements": {
+    "profit_owners": "2809481.58",
+    "profit_nci": "60858.06",
+    "group_profit": "2870339.64",
+    "translation_reserve_movement": "44456.11",
+    "acquisition_nci_at_spot": "1285958.29",
+    "nci_translation_reserve_movement": "-21708.82"
+  },
+  "closing_balances": {
+    "as_of": "2024-12-31",
+    "3100_share_capital": "1250000.00",
+    "3200_retained_earnings": null,
+    "known_3200_retained_earnings": "15414229.51",
+    "3300_translation_reserve": "456806.11",
+    "3400_non_controlling_interest": "1325107.53",
+    "total_closing_equity": null,
+    "known_total_closing_equity": "18446143.15"
+  },
+  "source_rows": [
+    "prior_year_group.csv:L2",
+    "prior_year_group.csv:L3",
+    "prior_year_group.csv:L4",
+    "prior_year_group.csv:L5"
+  ]
+}
